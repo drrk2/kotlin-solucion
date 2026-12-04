@@ -1,0 +1,1 @@
+Las tres imágenes simulacion_*.png son simulaciones visuales de la interfaz y estados esperados. No son capturas reales de Android Studio, emulador ni dispositivo. Para evidencia auténtica, ejecuta la app y toma capturas del emulador.
